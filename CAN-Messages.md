@@ -20,13 +20,13 @@ Endianness   : `Little`
 
 Byte | Name | DataType | Min | Max | Description / Remarks
 -----| ---- | -------- | --- | --- | --------------------- |
-`byte[0]` | Lock using alarm default remote | `bool` | 0 | 1 | 0: False, 1:True |
-`byte[1]` | Unlock using alarm default remote | `bool` | 0 | 1 | 0: False, 1:True |
-`byte[2]` | Remote Start using alarm default remote | `bool` | 0 | 1 | 0: False, 1:True |
-`byte[3]` | Open Trunk using alarm default remote | `bool` | 0 | 1 | 0: False, 1:True |
-`byte[4]` | Make siren using alarm default remote | `bool` | 0 | 1 | 0: False, 1:True |
-`byte[5]` | Turn off/on PKE mode on compatible alarm system | `bool` | 0 | 1 | 0: False, 1:True |
-`byte[6]` | Mute siren using alarm default remote | `bool` | 0 | 1 | 0: False, 1:True |
+`byte[0]` | Lock using alarm default remote | `bool` | 0 | 1 | 0: False, 1: True |
+`byte[1]` | Unlock using alarm default remote | `bool` | 0 | 1 | 0: False, 1: True |
+`byte[2]` | Remote Start using alarm default remote | `bool` | 0 | 1 | 0: False, 1: True |
+`byte[3]` | Open Trunk using alarm default remote | `bool` | 0 | 1 | 0: False, 1: True |
+`byte[4]` | Make siren using alarm default remote | `bool` | 0 | 1 | 0: False, 1: True |
+`byte[5]` | Turn off/on PKE mode on compatible alarm system | `bool` | 0 | 1 | 0: False, 1: True |
+`byte[6]` | Mute siren using alarm default remote | `bool` | 0 | 1 | 0: False, 1: True |
 `byte[7]` |
 
 2. #### Car Ignition Node
@@ -36,17 +36,14 @@ Byte | Name | DataType | Min | Max | Description / Remarks
 
 Byte | Name | DataType | Min | Max | Description / Remarks
 -----| ---- | -------- | --- | --- | --------------------- |
-`byte[0]` | [1-0] Reset Ignition | `int32` | 0 | 2 | 0: False, 1:True, 2: False |
-`byte[0]` | [2-1] ACC Switch | `int32` | 0 | 2 | 0: False, 1:True, 2: False |
-`byte[0]` | [3-2] ON Switch | `int32` | 0 | 2 | 0: False, 1:True, 2: False |
-`byte[0]` | [4-3] ON2 Switch | `int32` | 0 | 2 | 0: False, 1:True, 2: False |
-`byte[0]` | [5-4] STARTER Switch | `int32` | 0 | 2 | 0: False, 1:True, 2: False (Will engage starter for 2 seconds) |
-`byte[1]` | [1-0] HS ACC | `int32` | 0 | 2 | 0: False, 1:True, 2: False |
-`byte[1]` | [2-1] HS ON & ON2 | `int32` | 0 | 2 | 0: False, 1:True, 2: False |
-`byte[1]` | [3-2] HS STARTER | `int32` | 0 | 2 | 0: False, 1:True, 2: False (Will engage starter for 2 seconds) |
-`byte[2]` | [4-3] HS CAR START SEQUENCE | `int32` | 0 | 2 | 0: False, 1:True, 2: False (Will engage starter for 2 seconds) |
-`byte[3]` | [1-0| Immobilizer Switch | `int32` | 0 | 2 | 0: False, 1:True, 2: False |
-`byte[3]` | [2-1| Immobilizer Switch | `int32` | 0 | 2 | 0: False, 1:True, 2: False |
+`byte[0]` | [1-0] Reset Ignition | `int2` | 0 | 2 | 0: False, 1: True, 2: False |
+`byte[0]` | [2-1] ACC Switch | `int2` | 0 | 2 | 0: False, 1: True, 2: False |
+`byte[0]` | [3-2] ON Switch | `int2` | 0 | 2 | 0: False, 1: True, 2: False |
+`byte[0]` | [4-3] ON2 Switch | `int2` | 0 | 2 | 0: False, 1: True, 2: False |
+`byte[0]` | [5-4] STARTER Switch | `int2` | 0 | 2 | 0: False, 1:T rue, 2: False (Will engage starter for 2 seconds) |
+`byte[1]` | [2-0] HS CAR START SEQUENCE | `int3` | 0 | 4 | 0: OFF, 1: ACC, 2: ON & ON2, 3: START, 4: FAULT |
+`byte[2]` | [1-0] Immobilizer Switch | `int2` | 0 | 2 | 0: False, 1: True, 2: False |
+`byte[2]` | [2-1] Fuel Pump Switch | `int2` | 0 | 2 | 0: False, 1: True, 2: False |
 
 > HS means Human Simulated
 
