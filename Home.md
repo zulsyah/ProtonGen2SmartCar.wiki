@@ -1,4 +1,12 @@
-# Welcome to the Proton Gen2 SmartCar wiki!
+# Proton Gen2 SmartCar wiki!
 
-## Project history
-This project begin when I have finished my class project which is Honda CRV RD1 SmartCar. That project is quite similar to this one except this project have lot of features.
+## Developers
+- AZ Putra
+
+## General Resources
+- [Projects](https://github.com/zulsyah/ProtonGen2SmartCar/projects) - Shows ongoing/past projects related to this system
+- [PKE Alarm Installation Guide](#) - Complete step-by-step PKE alarm installation guide
+- [CANBus Messages](https://github.com/zulsyah/ProtonGen2SmartCar/wiki/CAN-Messages) - CompleteCANBus messages for this project
+- [Schematic Diagram](https://github.com/zulsyah/ProtonGen2SmartCar/wiki/Schematic-Diagram) - CompleteCANBus messages for this project
+
+## Development
