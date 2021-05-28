@@ -104,10 +104,11 @@ Endianness   : `Little`
        `byte[2]` | Blower Fan Speed | `int32` | 0 | 255 | 1~100 Percentage, 255: Fault |
        `byte[3]` | AC Power | `int32` | 0 | 255 | 1~100 Percentage, 255: Fault |
        `byte[4]` | Blower mode | `int3` | 0 | 4 | 0: Face, 1: Face and Leg, 2: Leg, 3: Leg and Defroster, 4: Defroster |
----
-20. #### LCD 16x4 Node
 
-   - Car RAW AC SendOut ACPanel
+## Accessories Node
+1. #### LCD Display
+
+   - LCD 16x4 I2C RAW SendOut Display
      + Message ID : `0x100`
      + Length : `5 byte`
 
