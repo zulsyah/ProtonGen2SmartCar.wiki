@@ -3,7 +3,7 @@
 ## Developers
 - [AZ Putra](http://cv.zulsyah.com)
 
-## Introduction
+## 👋 Introduction
 
 Assalamualaikum, thanks to the divine grace because with His grace I was able to make this project. The project is not fully completed but I am satisfied with what I have been able to achieve.
 
