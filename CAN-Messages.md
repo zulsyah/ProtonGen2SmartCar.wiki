@@ -1,13 +1,8 @@
 # Full documentation of CAN Messages used in Proton Gen2 SmartCar System
 
-Protocol use : `CAN 2.0A`
-
-Speed        : `500000 bit/s`
-
-Endianness   : `Little`
-
 ## Table of Content
 
+- [Introduction](#introduction)
 - [List of nodes and it's respective CAN ID/Message](#list-of-nodes-and-it-s-respective-can-id-message)
     + [Alarm Remote Node](#alarm-remote-node)
     + [Car Ignition Node](#car-ignition-node)
@@ -15,6 +10,14 @@ Endianness   : `Little`
     + [Air Conditioning Node](#air-conditioning-node)
 - [Accessories Node](#accessories-node)
     + [LCD Display](#lcd-display)
+
+## Introduction
+
+This Wiki shows all the CANBus data for this project
+
+- Protocol use : `CAN 2.0A`
+- Speed        : `500000 bit/s`
+- Endianness   : `Little`
 
 ## List of nodes and it's respective CAN ID/Message
 
@@ -115,7 +118,7 @@ Endianness   : `Little`
 
    - LCD 16x4 I2C RAW SendOut Display
      + Message ID : `0x100`
-     + Length : `5 byte`
+     + Length : `8 byte`
 
        Byte | Name | DataType | Min | Max | Description / Remarks
        -----| ---- | -------- | --- | --- | --------------------- |
