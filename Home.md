@@ -1,7 +1,7 @@
 # Proton Gen2 SmartCar wiki!
 
 ## Developers
-- [AZ Putra](https://cv.zulsyah.com)
+- [AZ Putra](http://cv.zulsyah.com)
 
 ## General Resources
 - [Projects](https://github.com/zulsyah/ProtonGen2SmartCar/projects) - Shows ongoing / past projects related to this system
