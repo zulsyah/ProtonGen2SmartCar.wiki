@@ -4,7 +4,7 @@
 - AZ Putra
 
 ## General Resources
-- [Projects](https://github.com/zulsyah/ProtonGen2SmartCar/projects) - Shows ongoing/past projects related to this system
+- [Projects](https://github.com/zulsyah/ProtonGen2SmartCar/projects) - Shows ongoing / past projects related to this system
 - [PKE Alarm Installation Guide](#) - Complete step-by-step PKE alarm installation guide
 - [CANBus Messages](https://github.com/zulsyah/ProtonGen2SmartCar/wiki/CAN-Messages) - CompleteCANBus messages for this project
 - [Schematic Diagram](https://github.com/zulsyah/ProtonGen2SmartCar/wiki/Schematic-Diagram) - CompleteCANBus messages for this project
